@@ -1,5 +1,5 @@
 _Welcome to the Progetto-K wiki!_
-![](https://raw.githubusercontent.com/claudio-unipv/GuessingGame/master/docs/guessinggame.png)
+
 ### PIATTAFORMA GESTIONE APPUNTI
 
 ## Prerequisiti:
