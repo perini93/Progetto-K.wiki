@@ -1,6 +1,6 @@
 Welcome to the Progetto-K wiki!
 
-**### PIATTAFORMA GESTIONE APPUNTI###**
+### PIATTAFORMA GESTIONE APPUNTI
 
 Casi d'uso:
 
