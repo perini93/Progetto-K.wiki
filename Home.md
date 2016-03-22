@@ -4,7 +4,7 @@ _Welcome to the Progetto-K wiki!_
 
 ## Prerequisiti:
 
-Lo studente effettua il login alla piattaforma ed accede all'elenco delle facotà disponibili.
+Lo studente effettua il login alla piattaforma ed accede all'elenco delle facoltà disponibili.
 
 ## Casi d'uso:
 
