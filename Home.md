@@ -2,7 +2,7 @@ _Welcome to the Progetto-K wiki!_
 
 ### PIATTAFORMA GESTIONE APPUNTI
 
-Casi d'uso:
+## Casi d'uso:
 
 1) **Download appunti**: Lo studente ha bisogno di un determinato documento. Effettua il login alla piattaforma ed accede all'elenco delle facoltà disponibili. Per ogni facoltà l'applicazione mostra la lista dei corsi relativi. Per ognuno di essi sarà presente la lista degli appunti scaricabili. L' utente seleziona un documento e lo scarica.
 
