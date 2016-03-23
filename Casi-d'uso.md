@@ -13,9 +13,9 @@
 
 3. **Q&A**:  Lo studente vuole porre una domanda relativa ad una materia. Entra nel corso d'interesse e accede al forum dedicato alle domande dove potrà ricevere le risposte. Esso potrà anche rispondere a sua volta alle domande poste dai colleghi.
 
-4. **Vendita libri** : Lo studente dispone di un testo che vuole vendere. Entra nel corso d'interesse e accede alla sezione dedicata alla compravendita dei libri. Tramite l'apposito bottone inserisce un nuovo annuncio.
+4. **Vendita libri**: Lo studente dispone di un testo che vuole vendere. Entra nel corso d'interesse e accede alla sezione dedicata alla compravendita dei libri. Tramite l'apposito bottone inserisce un nuovo annuncio.
 
-5. **Acquisto libri** : Lo studente necessita di un testo. Entra nel corso d'interesse e accede alla sezione dedicata alla compravendita dei libri. Verifica la disponibilità dello stesso e nel caso in cui fosse interessato, contatta il proprietario del libro. 
+5. **Acquisto libri**: Lo studente necessita di un testo. Entra nel corso d'interesse e accede alla sezione dedicata alla compravendita dei libri. Verifica la disponibilità dello stesso e nel caso in cui fosse interessato, contatta il proprietario del libro. 
 
 
 
