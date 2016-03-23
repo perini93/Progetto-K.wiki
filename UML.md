@@ -1,3 +1,3 @@
 UML Classi
 
-![uml](http://imgur.com/StRpHHr)
+![uml](http://i.imgur.com/StRpHHr.jpg)
