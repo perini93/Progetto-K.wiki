@@ -3,7 +3,7 @@
 
 ## Documentazione
 
-1. # Prerequisiti
+### 1. Prerequisiti
 2. # Casi d'uso
 3. # To-Do
 
