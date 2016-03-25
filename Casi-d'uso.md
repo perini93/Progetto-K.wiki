@@ -1,4 +1,8 @@
-# PIATTAFORMA GESTIONE APPUNTI
+# PIATTAFORMA APPUNTI
+
+### Attore (unico):
+
+* Lo studente
 
 ### Prerequisiti:
 
