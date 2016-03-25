@@ -4,7 +4,7 @@ Piattaforma volta agli studenti, che ha come scopo la condivisione di materiale 
 
 ## Documentazione
 
-1. Prerequisiti
+1. [prerequisiti](https://github.com/claudio-unipv/Progetto-K/wiki/Prerequisiti)
 2. Casi d'uso
 3. Dominio
 4. To-Do
