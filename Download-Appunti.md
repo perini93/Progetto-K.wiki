@@ -20,5 +20,5 @@
  * Lo studente non trova ciò di cui ha bisogno, accede alla sezione _Q&A_ e apre un topic a riguardo
 
 * **Requisiti Speciali:** 
- *Il sistema richiede una base di dati sulla quale immagazzinare i file caricati dagli utenti
+ * Il sistema richiede una base di dati sulla quale immagazzinare i file caricati dagli utenti
 
