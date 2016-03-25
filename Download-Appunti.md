@@ -14,10 +14,11 @@
 
 * **Postcondizioni:** File scaricato
 
-* **Scenario di successo:** Lo studente trova ul file di cui ha bisogno e ne effettua il download
+* **Scenario di successo:** Lo studente trova un file di cui ha bisogno e ne effettua il download
 
 * **Estensioni:**
  * Lo studente non trova ciò di cui ha bisogno, accede alla sezione _Q&A_ e apre un topic a riguardo
 
-* **Requisiti Speciali:** Il sistema richiede una base di dati sulla quale immagazzinare i file caricati dagli utenti.
+* **Requisiti Speciali:** 
+ *Il sistema richiede una base di dati sulla quale immagazzinare i file caricati dagli utenti
 
