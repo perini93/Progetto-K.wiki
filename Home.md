@@ -5,7 +5,10 @@ Piattaforma volta agli studenti, che ha come scopo la condivisione di materiale 
 ## Documentazione
 
 1. [**Prerequisiti**](https://github.com/claudio-unipv/Progetto-K/wiki/Prerequisiti)
+
 2. [**Casi d'uso**](https://github.com/claudio-unipv/Progetto-K/wiki/Casi-d'uso)
+
 3. [**Dominio**](https://github.com/claudio-unipv/Progetto-K/wiki/Dominio)
+
 4. **To-Do**
 
