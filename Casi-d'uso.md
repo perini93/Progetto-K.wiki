@@ -4,10 +4,6 @@
 
 * Lo studente
 
-### Prerequisiti:
-
-* L'utente deve essere uno studente dell'Università di Pavia ed avere quindi le credenziali d'accesso ai servizi online.
-* Lo studente, per accedere alle funzionalità della piattaforma, deve aver effettuato il login.
 
 ### Casi d'uso:
 
