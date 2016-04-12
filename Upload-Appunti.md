@@ -6,7 +6,7 @@
 
 * **Portata:** Gestione appunti universitari
 
-* **Frequenza**: Bassa frequenza di utilizzo
+* **Frequenza**: Bassa - Caso d'uso poco ricorrente
 
 * **Livello:** Caricare un file che si possiede
 
