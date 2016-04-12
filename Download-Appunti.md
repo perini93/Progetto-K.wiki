@@ -16,7 +16,10 @@
 
 * **Scenario di successo (Principale):** 
 
-Lo studente trova un file di cui ha bisogno e ne effettua il download
+ * Lo studente effettua il login
+ * Cerca e seleziona la facoltà e il corso desiderato
+ * Entra nella sezione appunti
+ * Trova il file di cui ha bisogno e ne effettua il download
 
 * **Scenario alternativo:**
  * Lo studente non trova ciò di cui ha bisogno, accede alla sezione _Q&A_ e apre un topic a riguardo
