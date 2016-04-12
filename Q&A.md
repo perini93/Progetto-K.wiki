@@ -8,25 +8,31 @@
 
 * **Frequenza**: Alta - Caso d'uso frequente dell'applicazione
 
-* **Livello:** Trovare e scaricare un file di cui si ha bisogno
+* **Livello:** Porre una domanda ai colleghi riguardante il corso oppure rispondere ad una già presente
 
 * **Attore Primario:** Lo studente (unica parte interessata)
 
+* **Attori Secondari:** Gli altri studenti che interagiscono
+
 * **Precondizioni:** [Prerequisiti](https://github.com/claudio-unipv/Progetto-K/wiki/Prerequisiti)
 
-* **Postcondizioni:** File scaricato
+* **Postcondizioni:** Domanda o risposta effettuata
 
 * **Scenario di successo (Principale):** 
 
  * Lo studente effettua il login
  * Cerca e seleziona la facoltà e il corso desiderato
- * Entra nella sezione appunti
- * Trova il file di cui ha bisogno e ne effettua il download
+ * Entra nella sezione Q&A
+ * Crea una nuova domanda e la pubblica
+ * Attente la risposta di un collega 
 
 * **Scenario alternativo:**
- * Lo studente entra nel corso desiderato ma non trova ciò di cui ha bisogno
- * Se ne ha necessità può accede alla sezione _Q&A_ e apre un topic a riguardo
+ * Lo studente entra nel corso desiderato
+ * Entra nella sezione Q&A
+ * Cerca una domanda di cui conosce la risposta
+ * Pubblica la risposta
 
 * **Requisiti Speciali:** 
- * Il sistema richiede una base di dati sulla quale immagazzinare i file caricati dagli utenti
+ * Il sistema richiede una base di dati sulla quale immagazzinare le domande e le risposte degli utenti.
+ * Il sistema deve prevedere un sistema di valutazione delle domande e delle risposte per poter evidenziare quelle   più interessanti
 
