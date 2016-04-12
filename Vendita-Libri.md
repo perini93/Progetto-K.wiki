@@ -4,13 +4,16 @@
 
 * **Nome:** Download Appunti
 
-* **Portata:** Gestione appunti universitari
+* **Portata:** Gestione Libri universitari
 
-* **Frequenza**: Molto alta - E' il caso d'uso più frequente dell'applicazione
+* **Frequenza**: media 
 
-* **Livello:** Trovare e scaricare un file di cui si ha bisogno
+* **Livello:** Trovare un libro di cui si ha bisogno e contattare lo studente che l ha messo in vendita
 
 * **Attore Primario:** Lo studente (unica parte interessata)
+
+*  **Attore Secondario:** Lo studente (unica parte interessata)
+
 
 * **Precondizioni:** [Prerequisiti](https://github.com/claudio-unipv/Progetto-K/wiki/Prerequisiti)
 
