@@ -16,7 +16,7 @@
 
 * **Scenario di successo:** Lo studente trova un file di cui ha bisogno e ne effettua il download
 
-* **Estensioni:**
+* **Scenario alternativo:**
  * Lo studente non trova ciò di cui ha bisogno, accede alla sezione _Q&A_ e apre un topic a riguardo
 
 * **Requisiti Speciali:** 
