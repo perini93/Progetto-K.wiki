@@ -6,7 +6,7 @@
 
 * **Portata:** Gestione appunti universitari
 
-* **Livello:** Trovare e scaricare un file che si necessita
+* **Livello:** Trovare e scaricare un file di cui si ha bisogno
 
 * **Attore Primario:** Lo studente (unica parte interessata)
 
