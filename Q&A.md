@@ -4,7 +4,7 @@
 
 * **Nome:** Domande e risposte
 
-* **Portata:** Gestione appunti universitari
+* **Portata:** Gestione domande riguardanti i corsi
 
 * **Frequenza**: Alta - Caso d'uso frequente dell'applicazione
 
@@ -34,5 +34,5 @@
 
 * **Requisiti Speciali:** 
  * Il sistema richiede una base di dati sulla quale immagazzinare le domande e le risposte degli utenti.
- * Il sistema deve prevedere un sistema di valutazione delle domande e delle risposte per poter evidenziare quelle   più interessanti
+ * Il sistema deve prevedere un sistema di valutazione delle domande e delle risposte per poter evidenziare quelle   di maggiore interesse
 
