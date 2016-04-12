@@ -8,6 +8,11 @@ Piattaforma volta agli studenti, che ha come scopo la condivisione di materiale 
    * [Prerequisiti](https://github.com/claudio-unipv/Progetto-K/wiki/1.1-Prerequisiti)
 
 2. [**Casi d'uso**](https://github.com/claudio-unipv/Progetto-K/wiki/2.0-Casi-d'uso)
+   * [Download Appunti](https://github.com/claudio-unipv/Progetto-K/wiki/2.1-Download-Appunti)
+   * [Upload Appunti](https://github.com/claudio-unipv/Progetto-K/wiki/2.2-Upload-Appunti)
+   * [Q&A](https://github.com/claudio-unipv/Progetto-K/wiki/2.3-Q&A)
+   * [Vendita Libri](https://github.com/claudio-unipv/Progetto-K/wiki/2.4-Vendita-Libri)
+   * [Acquisto Libri](https://github.com/claudio-unipv/Progetto-K/wiki/2.5-Acquisto-Libri)
 
 3. [**UML**](https://github.com/claudio-unipv/Progetto-K/wiki/3.0-UML)
 
