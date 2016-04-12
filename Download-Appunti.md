@@ -6,6 +6,8 @@
 
 * **Portata:** Gestione appunti universitari
 
+* **Frequenza** E' il caso d'uso più frequente dell'applicazione
+
 * **Livello:** Trovare e scaricare un file di cui si ha bisogno
 
 * **Attore Primario:** Lo studente (unica parte interessata)
