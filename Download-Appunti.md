@@ -6,7 +6,7 @@
 
 * **Portata:** Gestione appunti universitari
 
-* **Frequenza**: Alta frequenza di utilizzo - E' il caso d'uso più frequente dell'applicazione
+* **Frequenza**: Molto alta - E' il caso d'uso più frequente dell'applicazione
 
 * **Livello:** Trovare e scaricare un file di cui si ha bisogno
 
