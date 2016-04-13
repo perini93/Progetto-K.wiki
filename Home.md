@@ -1,6 +1,6 @@
 # PIATTAFORMA APPUNTI (progetto K)
 
-_Piattaforma volta agli studenti, che ha come scopo la condivisione di materiale didattico utile, ai fini di rendere il più completo possibile lo studio di una o più determinate materie_
+_Piattaforma rivolta agli studenti, che ha come scopo la condivisione di materiale didattico, utile ai fini di rendere il più completo possibile lo studio delle materie del corso di studi_
 
 ## Documentazione
 
