@@ -19,3 +19,6 @@ _Piattaforma rivolta agli studenti, che ha come scopo la condivisione di materia
 
 4. [**Database**](https://github.com/claudio-unipv/Progetto-K/wiki/4.0-Database)
 
+5. [**Rilascio Applicazione**](https://github.com/claudio-unipv/Progetto-K/wiki/5.0-Rilascio-Applicazione)
+
+
