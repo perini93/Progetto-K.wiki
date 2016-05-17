@@ -2,6 +2,8 @@
 
 _Piattaforma rivolta agli studenti, che ha come scopo la condivisione di materiale didattico, al fine di rendere il più completo possibile lo studio delle materie del corso di studi_
 
+![logo](http://i.imgur.com/bobKj10.png)
+
 ## Documentazione
 
 1. [**Introduzione**](https://github.com/claudio-unipv/Progetto-K/wiki/1.0-Introduzione)
