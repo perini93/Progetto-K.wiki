@@ -6,6 +6,9 @@ _Piattaforma rivolta agli studenti, che ha come scopo la condivisione di materia
 
 ## Documentazione
 
+- [**Link download Javadoc**]()
+
+
 1. [**Introduzione**](https://github.com/claudio-unipv/Progetto-K/wiki/1.0-Introduzione)
    * [Descrizione Progetto](https://github.com/claudio-unipv/Progetto-K/wiki/1.1-Descrizione Progetto)
    * [Prerequisiti](https://github.com/claudio-unipv/Progetto-K/wiki/1.2-Prerequisiti)
@@ -24,5 +27,3 @@ _Piattaforma rivolta agli studenti, che ha come scopo la condivisione di materia
 5. [**Rilascio Applicazione**](https://github.com/claudio-unipv/Progetto-K/wiki/5.0-Rilascio-Applicazione)
 
 6. [**Divisione Compiti**](https://github.com/claudio-unipv/Progetto-K/wiki/6.0-Divisione-Compiti)
-
-- [**Link download Javadoc**]()
