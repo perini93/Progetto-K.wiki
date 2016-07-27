@@ -24,3 +24,5 @@ _Piattaforma rivolta agli studenti, che ha come scopo la condivisione di materia
 5. [**Rilascio Applicazione**](https://github.com/claudio-unipv/Progetto-K/wiki/5.0-Rilascio-Applicazione)
 
 6. [**Divisione Compiti**](https://github.com/claudio-unipv/Progetto-K/wiki/6.0-Divisione-Compiti)
+
+- [**Link download Javadoc**]()
